@@ -1,8 +1,8 @@
-<!-- /* =======================================
+/* =========================================
    SIDE NAVIGATION CODING
    ========================================== */
 
-<!-- SIDE NAVIGATION: Rounded corners -->
+/* SIDE NAVIGATION: Rounded corners */
 #sideNavHead {
     border-radius: 10px 10px 0 0 !important;
 }
