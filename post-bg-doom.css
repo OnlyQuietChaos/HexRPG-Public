@@ -1,0 +1,47 @@
+/* ==========================================
+   CUSTOM FORUM POST BACKGROUND
+   ========================================== */
+
+/* MAIN POST CONTAINER */
+.forumReplyWrapper:has(a[href~="/userinfo/QuietChaos"]) {
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* BACKGROUND IMAGE */
+.forumReplyWrapper:has(a[href~="/userinfo/QuietChaos"])::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('https://i.ibb.co/v8sQJS5/Avengers-Doomsday-poster-wallpaper-for-tablet-and-pc.jpg') no-repeat center;
+    background-size: cover;
+    z-index: 0;
+    opacity: 0.5;
+}
+
+/* POST CONTENT ABOVE BACKGROUND */
+.forumReplyWrapper:has(a[href~="/userinfo/QuietChaos"]) > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* HEADER AND FOOTER GLASS EFFECT */
+.forumReplyWrapper:has(a[href~="/userinfo/QuietChaos"]) .forumReplyHeader,
+.forumReplyWrapper:has(a[href~="/userinfo/QuietChaos"]) .forumReplyFooter {
+    background-color: hsl(0deg 0% 0% / 32%);
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, .1);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+/* MESSAGE AREA GLASS EFFECT */
+.forumReplyWrapper:has(a[href~="/userinfo/QuietChaos"]) .forumReplyMessage {
+    border: thin solid rgba(255, 255, 255, .2);
+    background-color: hsl(0deg 0% 0% / 35%);
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 10px;
+    border-radius: 10px;
+}
