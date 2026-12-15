@@ -1,3 +1,4 @@
+
 /* =========================================
    SIDE NAVIGATION CODING
    ========================================== */
@@ -10,11 +11,9 @@
 #sideNavMenu {
     border-radius: 0 0 10px 10px !important;
 }
-</style>
 
 
-<!-- SIDE NAVIGATION: Outer border -->
-<style>
+/* SIDE NAVIGATION: Outer border */
 #sideNav {
     border: none !important;
 }
@@ -30,21 +29,16 @@
     border-right: 1px solid var(--color2) !important;
     border-bottom: 1px solid var(--color2) !important;
 }
-</style>
 
 
-<!-- SIDE NAVIGATION: Line under username -->
-<style>
+/* SIDE NAVIGATION: Line under username */
 #sideNavHead {
     border-bottom: 1px solid var(--color2) !important;
 }
-</style>
 
 
-<!-- THREADS: Border around each thread group -->
-<style>
+/* THREADS: Border around each thread group */
 .forumThreadsWrapper {
     border: 1px solid var(--color2) !important;
     border-radius: 10px !important;
 }
-</style>
