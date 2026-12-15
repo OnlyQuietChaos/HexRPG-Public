@@ -1,0 +1,33 @@
+
+<style>
+/* ==========================================
+   SIDE NAVIGATION COLORS
+   ========================================== */
+
+* {
+--color1: #F06A29; /** Warm Orange **/
+--color2: #C3E3E1; /** Soft Icy Aqua **/
+--color3: #244544; /** Deep Blue-Green **/
+--color4: #F5D85C; /** Soft Golden Yellow **/
+}
+
+#interactiveBanner {
+display: none;
+}
+
+a.menuToggle, a.menuToggle:hover, h4, h5, h6, #sideNavMenu b, .m-t-md, .m-b-md, .green, #footerMagic, #footerContent h3, #footerSubsidiaries {
+color: var(--color1) !important;
+}
+
+a.sideNavMenuLink:link, a.sideNavMenuLink:visited, #footerMenu a:link, #footerMenu a:visited, #dateTime, #mainContentNav a {
+color: var(--color2) !important;
+}
+
+a.sideNavMenuLink:Hover, .forumMembersInAreaTitle, .darkblue, .dark-blue, #footerCopyright, #footerDescription, p.a {
+color: var(--color3) !important;
+}
+
+a:hover, #footerMenu a:hover, #mainContentNav a:hover, a.sideNavMenuLink:hover {
+color: var(--color4) !important;
+}
+</style>
