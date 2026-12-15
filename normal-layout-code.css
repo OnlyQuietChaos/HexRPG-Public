@@ -1,0 +1,16 @@
+/* ==========================================
+   LAYOUT CODE NORMAL
+   ========================================== */
+#wrapper { background:url(https://i.ibb.co/qFXctXV7/Throne-Beneath-the-Sky-Transparent.png) no-repeat center;
+height:599px;
+width:auto;
+}
+#interactiveBanner {
+display:none;
+}
+#logo {
+background: none;
+}
+#social icons {
+display:none;
+}
