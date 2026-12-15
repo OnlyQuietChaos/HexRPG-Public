@@ -1,0 +1,93 @@
+/* ==========================================
+   LAYOUT WITH TOP BAR APPEARING LATER
+   ========================================== */
+
+
+#wrapper { background:url(https://i.ibb.co/3QP4KP7/Parallel-Layout-Transparent-2.png) no-repeat center;
+height:599px;
+width:auto;
+}
+#interactiveBanner {
+display:none;
+}
+#logo {
+background: none;
+}
+#social icons {
+display:none;
+}
+.dark-blue {
+background: transparent;
+}
+
+.dark-blue a {
+display: none;
+}
+@media only screen and (min-width: 1024px) {
+#topBar::before,
+#topSearch {
+opacity: 0;
+pointer-events: none;
+}
+#topBar {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 54px;
+background: 0 0 !important;
+border-bottom: none !important;
+box-shadow: none !important;
+}
+#topBar::before {
+content: "";
+position: absolute;
+inset: 0;
+background: linear-gradient(hsl(200deg 9% 9%) 20%, transparent);
+animation: linear both topbar-fade;
+animation-timeline: scroll(root);
+animation-range: 0 54px;
+z-index: -1;
+}
+@keyframes topbar-fade {
+from {
+opacity: 0;
+}
+to {
+opacity: 1;
+}
+}
+#logoIcon {
+opacity: 0;
+animation: linear both logo-fade;
+animation-timeline: scroll(root);
+animation-range: 0 54px;
+}
+@keyframes logo-fade {
+0%,
+90% {
+opacity: 0;
+}
+100% {
+opacity: 1;
+}
+}
+#topSearch {
+animation: linear both search-fade;
+animation-timeline: scroll(root);
+animation-range: 0 54px;
+}
+@keyframes search-fade {
+0%,
+90% {
+opacity: 0;
+}
+100% {
+opacity: 1;
+pointer-events: auto;
+
+}
+}
+}
+
+
