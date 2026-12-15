@@ -1,5 +1,4 @@
 
-<style>
 /* ==========================================
    SIDE NAVIGATION COLORS
    ========================================== */
@@ -30,4 +29,3 @@ color: var(--color3) !important;
 a:hover, #footerMenu a:hover, #mainContentNav a:hover, a.sideNavMenuLink:hover {
 color: var(--color4) !important;
 }
-</style>
