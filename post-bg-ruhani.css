@@ -1,0 +1,47 @@
+/* ==========================================
+   CUSTOM FORUM POST BACKGROUND
+   ========================================== */
+
+/* MAIN POST CONTAINER */
+.forumReplyWrapper:has(a[href~="/userinfo/Ruhani_16"]) {
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* BACKGROUND IMAGE */
+.forumReplyWrapper:has(a[href~="/userinfo/Ruhani_16"])::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('https://i.ibb.co/wF7SZy1W/darkacademia-wallpaper.jpg') no-repeat center;
+    background-size: cover;
+    z-index: 0;
+    opacity: 0.2;
+}
+
+/* POST CONTENT ABOVE BACKGROUND */
+.forumReplyWrapper:has(a[href~="/userinfo/Ruhani_16"]) > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* HEADER AND FOOTER GLASS EFFECT */
+.forumReplyWrapper:has(a[href~="/userinfo/Ruhani_16"]) .forumReplyHeader,
+.forumReplyWrapper:has(a[href~="/userinfo/Ruhani_16"]) .forumReplyFooter {
+    background-color: hsl(0deg 0% 0% / 32%);
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, .1);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+/* MESSAGE AREA GLASS EFFECT */
+.forumReplyWrapper:has(a[href~="/userinfo/Ruhani_16"]) .forumReplyMessage {
+    border: thin solid rgba(255, 255, 255, .2);
+    background-color: hsl(0deg 0% 0% / 35%);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 10px;
+    border-radius: 10px;
+}
