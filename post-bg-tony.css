@@ -47,3 +47,31 @@
     border-radius: 10px;
 }
 
+
+/* ==========================================
+CUSTOM FORUM POST BOTTOM-LEFT IMAGE ON TOP
+========================================== */
+
+.forumReplyWrapper:has(a[href~="/userinfo/QuietChaos"]) {
+    position: relative;
+}
+
+.forumReplyWrapper:has(a[href~="/userinfo/QuietChaos"])::before {
+    content: '';
+    position: absolute;
+
+    bottom: 12px;
+    left: 15px;
+
+    width: 400px;
+    height: 200px;
+
+    background-image: url('https://i.ibb.co/73nZvdS/stark-industries-1.png');
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: contain;
+
+    opacity: 0.5;
+    pointer-events: none;
+    z-index: 10;
+}
