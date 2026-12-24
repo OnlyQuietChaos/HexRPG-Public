@@ -13,7 +13,7 @@ const defaultBackground =
    FORUM ID
    ========================================== */
 
-const forumID = "318678";
+const forumID = "317014";
 
 
 /* ==========================================
@@ -23,12 +23,12 @@ const forumID = "318678";
 const backgroundAssignments = [
 
     {
-        threadIDs: ["255979", "255978"],
+        threadIDs: ["237791", "237797"],
         css: "https://onlyquietchaos.github.io/HexRPG-Public/post-bg-doom.css"
     },
 
     {
-        threadIDs: ["255940"],
+        threadIDs: ["237969"],
         css: "https://onlyquietchaos.github.io/HexRPG-Public/post-bg-minions.css"
     },
 
