@@ -23,12 +23,12 @@ const forumID = "318678";
 const backgroundAssignments = [
 
     {
-        threadID: "255979", "255978",
+        threadIDs: ["255979", "255978"],
         css: "https://onlyquietchaos.github.io/HexRPG-Public/post-bg-doom.css"
     },
 
     {
-        threadID: "255940",
+        threadIDs: ["255940"],
         css: "https://onlyquietchaos.github.io/HexRPG-Public/post-bg-minions.css"
     },
 
@@ -36,7 +36,7 @@ const backgroundAssignments = [
     COPY THIS BLOCK TO ADD ANOTHER BACKGROUND:
 
     {
-        threadID: "YOUR_THREAD_ID",
+        threadIDs: ["THREAD_ID_1", "THREAD_ID_2"],
         css: "YOUR_CSS_FILE_LINK"
     },
 
@@ -63,7 +63,7 @@ const currentThread = threadMatch ? threadMatch[1] : null;
    ========================================== */
 
 const selectedBackground = backgroundAssignments.find(
-    background => background.threadID === currentThread
+    background => background.threadIDs.includes(currentThread)
 );
 
 const backgroundToLoad = selectedBackground
