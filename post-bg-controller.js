@@ -23,7 +23,7 @@ const forumID = "317014";
 const backgroundAssignments = [
 
     {
-        threadIDs: ["237791", "237797"],
+        threadIDs: ["237791", "237797", "237795", "237796", "237794", "237799", "237793", "237792", "237801", "237790", "237802", "237800"],
         css: "https://onlyquietchaos.github.io/HexRPG-Public/post-bg-doom.css"
     },
 
