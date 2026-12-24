@@ -10,14 +10,39 @@ const defaultBackground =
 
 
 /* ==========================================
-   BACKGROUND ASSIGNMENT
+   FORUM ID
    ========================================== */
 
 const forumID = "318678";
-const threadID = "255943";
 
-const backgroundCSS =
-    "https://onlyquietchaos.github.io/HexRPG-Public/post-bg-doom.css";
+
+/* ==========================================
+   BACKGROUND ASSIGNMENTS
+   ========================================== */
+
+const backgroundAssignments = [
+
+    {
+        threadID: "255979", "255978",
+        css: "https://onlyquietchaos.github.io/HexRPG-Public/post-bg-doom.css"
+    },
+
+    {
+        threadID: "255940",
+        css: "https://onlyquietchaos.github.io/HexRPG-Public/post-bg-minions.css"
+    },
+
+    /*
+    COPY THIS BLOCK TO ADD ANOTHER BACKGROUND:
+
+    {
+        threadID: "YOUR_THREAD_ID",
+        css: "YOUR_CSS_FILE_LINK"
+    },
+
+    */
+
+];
 
 
 /* ==========================================
@@ -37,14 +62,24 @@ const currentThread = threadMatch ? threadMatch[1] : null;
    SELECT BACKGROUND
    ========================================== */
 
-const backgroundToLoad = currentThread === threadID
-    ? backgroundCSS
+const selectedBackground = backgroundAssignments.find(
+    background => background.threadID === currentThread
+);
+
+const backgroundToLoad = selectedBackground
+    ? selectedBackground.css
     : defaultBackground;
 
 
 /* ==========================================
    LOAD SELECTED STYLESHEET
    ========================================== */
+
+const oldStylesheet = document.getElementById("qc-post-background");
+
+if (oldStylesheet) {
+    oldStylesheet.remove();
+}
 
 const stylesheet = document.createElement("link");
 
