@@ -1,0 +1,86 @@
+/* ==========================================
+   CUSTOM FORUM POST BACKGROUND
+   ========================================== */
+
+/* MAIN POST CONTAINER */
+.forumReplyWrapper:has(a.spells__identifier-username[href="/userinfo/Mrs NorrisHexrpg"]) {
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* BACKGROUND IMAGE */
+.forumReplyWrapper:has(a.spells__identifier-username[href="/userinfo/Mrs NorrisHexrpg"])::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('https://i.ibb.co/zW3Kyydr/image.jpg') no-repeat center;
+    background-size: cover;
+    z-index: 0;
+    opacity: 0.35;
+}
+
+/* POST CONTENT ABOVE BACKGROUND */
+.forumReplyWrapper:has(a.spells__identifier-username[href="/userinfo/Mrs NorrisHexrpg"]) > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* HEADER AND FOOTER GLASS EFFECT */
+.forumReplyWrapper:has(a.spells__identifier-username[href="/userinfo/Mrs NorrisHexrpg"])
+.forumReplyHeader,
+.forumReplyWrapper:has(a.spells__identifier-username[href="/userinfo/Mrs NorrisHexrpg"]) 
+.forumReplyFooter {
+    background-color: hsl(0deg 0% 0% / 32%);
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, .1);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+/* MESSAGE AREA GLASS EFFECT */
+.forumReplyWrapper:has(a.spells__identifier-username[href="/userinfo/Mrs NorrisHexrpg"])
+.forumReplyMessage {
+    border: thin solid rgba(255, 255, 255, .2);
+    background-color: hsl(0deg 0% 0% / 35%);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 10px;
+    border-radius: 10px;
+}
+</style>
+
+
+
+
+
+
+<style>
+/* ==========================================
+CUSTOM FORUM POST BOTTOM-LEFT IMAGE ON TOP
+========================================== */
+
+.forumReplyWrapper:has(a.spells__identifier-username[href="/userinfo/Mrs NorrisHexrpg"]) {
+    position: relative;
+}
+
+.forumReplyWrapper:has(a.spells__identifier-username[href="/userinfo/Mrs NorrisHexrpg"])::before {
+    content: '';
+    position: absolute;
+
+    bottom: 30px;
+    left: 50px;
+
+    width: 600px;
+    height: 300px;
+
+    background-image: url('https://i.ibb.co/Zzkc9HVF/4.png');
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: contain;
+
+    opacity: 0.7;
+    pointer-events: none;
+    z-index: 10;
+}
+
